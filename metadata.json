@@ -1,0 +1,5 @@
+{
+  "name": "Nitro Drift Arcade",
+  "description": "A high-octane arcade car controller with drifting and nitro mechanics, ported from Unity physics logic.",
+  "requestFramePermissions": []
+}
